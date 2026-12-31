@@ -8,7 +8,7 @@
 
 ## About me (>.<)
 
-<img src="./assets/logo.png" alt="KR logo" width="120" align="left" hspace="16"/>
+<img src="./assets/logo-v2.png" alt="KR logo" width="120" align="left" hspace="16"/>
 
 I'm a B.Tech student in AI and Data Science at **KL University** (2024–2028), with a **GPA of 8.93** and Honours in Cloud. I like building things people actually use. Right now I'm learning Rust, advanced Java, advanced Python and SAP CPI. I'm certified as an AWS Cloud Practitioner and in Advanced Automation.
 
