@@ -2,10 +2,13 @@
 
 <img src="./assets/hero-banner.svg" alt="Kaushik Ramachandruni" width="100%" />
 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=AI+%26+Data+Science+student;Java+%7C+Python+%7C+React;Currently+learning+Rust+%F0%9F%A6%80" alt="Typing intro"/>
+
 <p>
+  <a href="https://kaushik.is-a.dev/"><img src="https://img.shields.io/badge/Portfolio-8b5cf6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/kaushik-ramachandruni/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:kaushik.ramachandruni@hotmail.com"><img src="https://img.shields.io/badge/Email-0ea5e9?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email"/></a>
   <a href="https://github.com/diabloval"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-  <a href="https://github.com/diabloafk"><img src="https://img.shields.io/badge/Personal_Projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="Personal projects"/></a>
-  <!-- Add LinkedIn and email badges here -->
 </p>
 
 <img src="https://komarev.com/ghpvc/?username=diabloval&label=PROFILE+VIEWS&color=38bdf8&style=flat-square" alt="Profile views"/>
@@ -19,7 +22,6 @@
 
 - 🎓 B.Tech in AI & Data Science at **KL University** (2024–2028), with Honours in Cloud
 - 🌱 Currently learning **Rust, advanced Java, advanced Python and SAP CPI**
-- ⛏️ I build Minecraft mods
 - 📜 Certified: **AWS Cloud Practitioner**, **Advanced Automation**
 
 ---
@@ -28,29 +30,23 @@
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
       <h3 align="center">🎓 WorkStudyProgram</h3>
-      <p align="center"><strong>Academic Project</strong></p>
-          </td>
-    <td width="50%" valign="top">
+      <p align="center"><strong>Student Work-Study Platform</strong></p>
+      <p align="center">Helps institutions track student progress across roles and departments.</p>
+      <p align="center"><code>React</code> <code>Vite</code> <code>JavaScript</code></p>
+    </td>
+    <td width="33%" valign="top">
       <h3 align="center">🏠 <a href="https://github.com/vishal-reddyk/GharValue">GharValue</a></h3>
-      <p align="center"><strong>Home Value &amp; Improvement Advisor</strong></p>
-      <p>Submit a property, see its value on a dashboard and explore improvement recommendations with cost vs gain. Includes an admin panel.</p>
-      <p align="center"><code>React</code> • <code>Axios</code> • <code>Firebase</code></p>
+      <p align="center"><strong>Home Improvement Advisor</strong></p>
+      <p align="center">Estimated property value, potential gains and improvement recommendations.</p>
+      <p align="center"><code>React</code> <code>Spring Boot</code> <code>SQL</code></p>
     </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
       <h3 align="center">🤖 <a href="https://github.com/diabloval/erp-extension">KL ERP Guide</a></h3>
-      <p align="center"><strong>Browser Extension &amp; Chat Assistant</strong></p>
-      <p>Ask a question about the university ERP and see the right menu highlighted on the page.</p>
-      <p align="center"><code>JavaScript</code> • <code>Chrome Extension</code> • <code>Manifest V3</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">📒 <a href="https://github.com/diabloafk">PokeLogger</a></h3>
-      <p align="center"><strong>Minecraft Server Logging Mod</strong></p>
-      <p>CoreProtect-style logger for Pixelmon: tracks trades, gifts, captures, evolutions and more, with lookup, export and purge.</p>
-      <p align="center"><code>Java</code> • <code>NeoForge</code> • <code>SQLite</code> • <code>Gradle</code></p>
+      <p align="center"><strong>Chrome Extension</strong></p>
+      <p align="center">Ask a question and see the right ERP menu highlighted on the page.</p>
+      <p align="center"><code>JavaScript</code> <code>Manifest V3</code></p>
     </td>
   </tr>
 </table>
@@ -91,5 +87,7 @@
 <div align="center">
 
 ### ⚡ Learn it. Build it. Ship it.
+
+<a href="https://kaushik.is-a.dev/">kaushik.is-a.dev</a>
 
 </div>
