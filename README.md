@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero-banner.svg" alt="Hi, I'm Kaushik" width="100%"/>
+<img src="./assets/banner-v2.svg" alt="Hi, I'm Kaushik" width="100%"/>
 
 <a href="https://kaushik.is-a.dev/"><img src="https://img.shields.io/badge/Portfolio-0a0a0a?style=for-the-badge&logo=googlechrome&logoColor=c74a4b" alt="Portfolio"/></a> <a href="https://www.linkedin.com/in/kaushik-ramachandruni/"><img src="https://img.shields.io/badge/LinkedIn-0a0a0a?style=for-the-badge&logo=linkedin&logoColor=c74a4b" alt="LinkedIn"/></a> <a href="mailto:kaushik.ramachandruni@hotmail.com"><img src="https://img.shields.io/badge/Email-0a0a0a?style=for-the-badge&logo=maildotru&logoColor=c74a4b" alt="Email"/></a>
 
@@ -61,4 +61,3 @@ I'm a B.Tech student in AI and Data Science at **KL University** (2024–2028), 
 ## Get in touch!
 
 I'm always open to internships and collaborations. Feel free to reach out! (っ'ヮ'c)
-
