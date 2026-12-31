@@ -30,20 +30,22 @@
   <tr>
     <td width="50%" valign="top">
       <h3 align="center">🎓 WorkStudyProgram</h3>
-      <p>Academic project.</p>
-    </td>
+      <p align="center"><strong>Academic Project</strong></p>
+          </td>
     <td width="50%" valign="top">
       <h3 align="center">🏠 GharValue</h3>
-      <p>Academic project.</p>
-    </td>
+      <p align="center"><strong>Academic Project</strong></p>
+          </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3 align="center">🤖 University Portal Helper</h3>
+      <p align="center"><strong>Chatbot &amp; Assistant</strong></p>
       <p>A chatbot and helper for my university portal.</p>
     </td>
     <td width="50%" valign="top">
       <h3 align="center">📒 <a href="https://github.com/diabloafk">PokeLogger</a></h3>
+      <p align="center"><strong>Minecraft Server Logging Mod</strong></p>
       <p>CoreProtect-style logger for Pixelmon: tracks trades, gifts, captures, evolutions and more, with lookup, export and purge.</p>
       <p align="center"><code>Java</code> • <code>NeoForge</code> • <code>SQLite</code> • <code>Gradle</code></p>
     </td>
@@ -79,4 +81,12 @@
 
 <div align="center">
   <img src="https://ghchart.rshah.org/38bdf8/diabloval" alt="Contribution calendar" width="95%" />
+</div>
+
+---
+
+<div align="center">
+
+### ⚡ Learn it. Build it. Ship it.
+
 </div>
