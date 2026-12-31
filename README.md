@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/37046308/README.md)
 <div align="center">
 
 <img src="./assets/hero-banner.svg" alt="Kaushik Ramachandruni" width="100%" />
