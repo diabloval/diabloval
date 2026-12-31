@@ -1,0 +1,82 @@
+<div align="center">
+
+<img src="./assets/hero-banner.svg" alt="Kaushik Ramachandruni" width="100%" />
+
+<p>
+  <a href="https://github.com/diabloval"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+  <a href="https://github.com/diabloafk"><img src="https://img.shields.io/badge/Personal_Projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="Personal projects"/></a>
+  <!-- Add LinkedIn and email badges here -->
+</p>
+
+<img src="https://komarev.com/ghpvc/?username=diabloval&label=PROFILE+VIEWS&color=38bdf8&style=flat-square" alt="Profile views"/>
+<img src="https://img.shields.io/github/followers/diabloval?label=FOLLOWERS&style=flat-square&color=38bdf8" alt="Followers"/>
+
+</div>
+
+---
+
+## 💫 About Me
+
+- 🎓 B.Tech in AI & Data Science at **KL University** (2024–2028), with Honours in Cloud
+- 🌱 Currently learning **Rust, advanced Java, advanced Python and SAP CPI**
+- ⛏️ I build Minecraft mods
+- 📜 Certified: **AWS Cloud Practitioner**, **Advanced Automation**
+
+---
+
+## 🚀 Featured Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">🎓 WorkStudyProgram</h3>
+      <p>Academic project.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">🏠 GharValue</h3>
+      <p>Academic project.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">🤖 University Portal Helper</h3>
+      <p>A chatbot and helper for my university portal.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">📒 <a href="https://github.com/diabloafk">PokeLogger</a></h3>
+      <p>CoreProtect-style logger for Pixelmon: tracks trades, gifts, captures, evolutions and more, with lookup, export and purge.</p>
+      <p align="center"><code>Java</code> • <code>NeoForge</code> • <code>SQLite</code> • <code>Gradle</code></p>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 💻 Tech Stack
+
+| Category | Technologies |
+| :--- | :--- |
+| **Languages** | <img src="https://skillicons.dev/icons?i=python,java,js,html,css" /> |
+| **Frameworks & Libraries** | <img src="https://skillicons.dev/icons?i=django,opencv" /> |
+| **Data** | <img src="https://skillicons.dev/icons?i=mysql,sqlite" /> <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" /> |
+| **Cloud & Tools** | <img src="https://skillicons.dev/icons?i=aws,git,github,linux,gradle" /> |
+| **Learning** | <img src="https://skillicons.dev/icons?i=rust" /> |
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+  <img height="170" src="https://github-readme-stats.shion.dev/api?username=diabloval&show_icons=true&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=38bdf8&text_color=c9d1d9" alt="GitHub stats" />
+  <img height="170" src="https://streak-stats.demolab.com/?user=diabloval&hide_border=true&background=0d1117&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e" alt="GitHub streak" />
+  <br/><br/>
+  <img width="55%" src="https://github-readme-stats.shion.dev/api/top-langs/?username=diabloval&layout=compact&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=c9d1d9" alt="Top languages" />
+</div>
+
+---
+
+## 📈 Contribution Activity
+
+<div align="center">
+  <img src="https://ghchart.rshah.org/38bdf8/diabloval" alt="Contribution calendar" width="95%" />
+</div>
