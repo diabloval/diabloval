@@ -20,7 +20,7 @@
 
 ## 💫 About Me
 
-- 🎓 B.Tech in AI & Data Science at **KL University** (2024–2028), with Honours in Cloud
+- 🎓 B.Tech in AI & Data Science at **KL University** (2024–2028), with Honours in Cloud · **GPA 8.93**
 - 🌱 Currently learning **Rust, advanced Java, advanced Python and SAP CPI**
 - 📜 Certified: **AWS Cloud Practitioner**, **Advanced Automation**
 
