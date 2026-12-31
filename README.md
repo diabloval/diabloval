@@ -1,93 +1,64 @@
 <div align="center">
 
-<img src="./assets/hero-banner.svg" alt="Kaushik Ramachandruni" width="100%" />
+<img src="./assets/hero-banner.svg" alt="Hi, I'm Kaushik" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=AI+%26+Data+Science+student;Java+%7C+Python+%7C+React;Currently+learning+Rust+%F0%9F%A6%80" alt="Typing intro"/>
-
-<p>
-  <a href="https://kaushik.is-a.dev/"><img src="https://img.shields.io/badge/Portfolio-8b5cf6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://www.linkedin.com/in/kaushik-ramachandruni/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:kaushik.ramachandruni@hotmail.com"><img src="https://img.shields.io/badge/Email-0ea5e9?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email"/></a>
-  <a href="https://github.com/diabloval"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-</p>
-
-<img src="https://komarev.com/ghpvc/?username=diabloval&label=PROFILE+VIEWS&color=38bdf8&style=flat-square" alt="Profile views"/>
-<img src="https://img.shields.io/github/followers/diabloval?label=FOLLOWERS&style=flat-square&color=38bdf8" alt="Followers"/>
+<a href="https://kaushik.is-a.dev/"><img src="https://img.shields.io/badge/Portfolio-0a0a0a?style=for-the-badge&logo=googlechrome&logoColor=c74a4b" alt="Portfolio"/></a> <a href="https://www.linkedin.com/in/kaushik-ramachandruni/"><img src="https://img.shields.io/badge/LinkedIn-0a0a0a?style=for-the-badge&logo=linkedin&logoColor=c74a4b" alt="LinkedIn"/></a> <a href="mailto:kaushik.ramachandruni@hotmail.com"><img src="https://img.shields.io/badge/Email-0a0a0a?style=for-the-badge&logo=maildotru&logoColor=c74a4b" alt="Email"/></a>
 
 </div>
 
----
+## About me (>.<)
 
-## 💫 About Me
+<img src="./assets/logo.png" alt="KR logo" width="120" align="left" hspace="16"/>
 
-- 🎓 B.Tech in AI & Data Science at **KL University** (2024–2028), with Honours in Cloud · **GPA 8.93**
-- 🌱 Currently learning **Rust, advanced Java, advanced Python and SAP CPI**
-- 📜 Certified: **AWS Cloud Practitioner**, **Advanced Automation**
+I'm a B.Tech student in AI and Data Science at **KL University** (2024–2028), with a **GPA of 8.93** and Honours in Cloud. I like building things people actually use. Right now I'm learning Rust, advanced Java, advanced Python and SAP CPI. I'm certified as an AWS Cloud Practitioner and in Advanced Automation.
 
----
+<br clear="left"/>
 
-## 🚀 Featured Projects
+## Skills
+
+<div align="center">
+<img src="https://skillicons.dev/icons?i=java,py,js,react,spring,django,nodejs,mysql,sqlite,git,linux,rust&perline=6" alt="Java, Python, JavaScript, React, Spring Boot, Django, Node.js, MySQL, SQLite, Git, Linux, Rust"/>
+</div>
+
+## Projects (ᵔ◡ᵔ)
 
 <table>
-  <tr>
-    <td width="33%" valign="top">
-      <h3 align="center">🎓 WorkStudyProgram</h3>
-      <p align="center"><strong>Student Work-Study Platform</strong></p>
-      <p align="center">Helps institutions track student progress across roles and departments.</p>
-      <p align="center"><code>React</code> <code>Vite</code> <code>JavaScript</code></p>
-    </td>
-    <td width="33%" valign="top">
-      <h3 align="center">🏠 <a href="https://github.com/vishal-reddyk/GharValue">GharValue</a></h3>
-      <p align="center"><strong>Home Improvement Advisor</strong></p>
-      <p align="center">Estimated property value, potential gains and improvement recommendations.</p>
-      <p align="center"><code>React</code> <code>Spring Boot</code> <code>SQL</code></p>
-    </td>
-    <td width="33%" valign="top">
-      <h3 align="center">🤖 <a href="https://github.com/diabloval/erp-extension">KL ERP Guide</a></h3>
-      <p align="center"><strong>Chrome Extension</strong></p>
-      <p align="center">Ask a question and see the right ERP menu highlighted on the page.</p>
-      <p align="center"><code>JavaScript</code> <code>Manifest V3</code></p>
-    </td>
-  </tr>
+<tr>
+<td width="50%" valign="top">
+<h3>PokeLogger</h3>
+<p>A CoreProtect-style Pixelmon mod that logs trades, captures, evolutions and more.</p>
+<p><code>Java</code> <code>NeoForge</code> <code>SQLite</code> <code>Gradle</code></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/diabloval/erp-extension">KL ERP Guide</a></h3>
+<p>A chatbot extension that highlights the right university portal menu for your question.</p>
+<p><code>JavaScript</code> <code>Manifest V3</code></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/vishal-reddyk/GharValue">GharValue</a></h3>
+<p>A property improvement platform with estimated value, potential gains and saved ideas.</p>
+<p><code>React</code> <code>Spring Boot</code> <code>SQL</code> <code>Node.js</code></p>
+</td>
+<td width="50%" valign="top">
+<h3>WorkStudyProgram</h3>
+<p>Tracks student work-study progress across roles and departments.</p>
+<p><code>React</code> <code>Vite</code> <code>JavaScript</code> <code>CSS</code></p>
+</td>
+</tr>
 </table>
 
----
-
-## 💻 Tech Stack
-
-| Category | Technologies |
-| :--- | :--- |
-| **Languages** | <img src="https://skillicons.dev/icons?i=python,java,js,html,css" /> |
-| **Frameworks & Libraries** | <img src="https://skillicons.dev/icons?i=django,react,opencv" /> |
-| **Data** | <img src="https://skillicons.dev/icons?i=mysql,sqlite" /> <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" /> |
-| **Cloud & Tools** | <img src="https://skillicons.dev/icons?i=aws,firebase,git,github,linux,gradle" /> |
-| **Learning** | <img src="https://skillicons.dev/icons?i=rust" /> |
-
----
-
-## 📊 GitHub Analytics
+## Stats
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.shion.dev/api?username=diabloval&show_icons=true&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=38bdf8&text_color=c9d1d9" alt="GitHub stats" />
-  <img height="170" src="https://streak-stats.demolab.com/?user=diabloval&hide_border=true&background=0d1117&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e" alt="GitHub streak" />
-  <br/><br/>
-  <img width="55%" src="https://github-readme-stats.shion.dev/api/top-langs/?username=diabloval&layout=compact&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=c9d1d9" alt="Top languages" />
+<img height="170" src="https://github-readme-stats.shion.dev/api?username=diabloval&show_icons=true&hide_border=true&bg_color=0a0a0a&title_color=c74a4b&icon_color=c74a4b&text_color=a1a1a1" alt="GitHub stats"/>
+<img height="170" src="https://streak-stats.demolab.com/?user=diabloval&hide_border=true&background=0a0a0a&ring=c74a4b&fire=c74a4b&currStreakLabel=c74a4b&sideLabels=a1a1a1&currStreakNum=fafafa&sideNums=fafafa&dates=a1a1a1" alt="GitHub streak"/>
+<br/>
+<img src="https://ghchart.rshah.org/c74a4b/diabloval" alt="Contribution calendar" width="95%"/>
 </div>
 
----
+## Get in touch!
 
-## 📈 Contribution Activity
+I'm always open to internships and collaborations. Feel free to reach out! (っ'ヮ'c)
 
-<div align="center">
-  <img src="https://ghchart.rshah.org/38bdf8/diabloval" alt="Contribution calendar" width="95%" />
-</div>
-
----
-
-<div align="center">
-
-### ⚡ Learn it. Build it. Ship it.
-
-<a href="https://kaushik.is-a.dev/">kaushik.is-a.dev</a>
-
-</div>
